@@ -26,6 +26,7 @@ jobs:
           cp design.css _site/design.css
           cp -R js _site/js
           cp -R studies _site/studies
+          cp -R assets _site/assets
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site

@@ -110,3 +110,46 @@ body,button,input,select,textarea{font-family:Arial,Helvetica,sans-serif}
  .explore .choice span{font-size:15px;margin-top:7px}
 }
 @media(prefers-reduced-motion:reduce){.explore .choice canvas{transition:none}.explore .choice:hover canvas{transform:none}}
+
+/* Ballet for page titles; keep navigation and body text readable. */
+.page h1,.gate-title{font-family:"Ballet",cursive;font-weight:400;letter-spacing:0}
+.page h1 .char{padding-right:.04em}
+
+/* The entrance and cover use bold sans-serif lettering; interior titles use Ballet. */
+.gate-title,.home h1{font-family:Arial,Helvetica,sans-serif;font-weight:800;letter-spacing:-.075em}
+.home h1{left:4%;top:18%;font-size:clamp(90px,19vw,285px);line-height:.78;color:#111}
+.home h1 .word:last-child{font-style:normal}
+.home .intro{top:auto;bottom:18%;left:auto;right:7%;width:25%}
+@media(max-width:700px){.home h1{left:6%;top:27%;font-size:clamp(82px,21vw,150px);line-height:.85}.home .intro{left:8%;right:auto;bottom:21%;width:75%}}
+
+/* A reading space for the project and its book. */
+.menu-overlay,.menu-overlay button{font-family:'Montserrat Alternates',Arial,sans-serif}
+.menu-card-title{font-family:'Montserrat Alternates',Arial,sans-serif;font-weight:400;letter-spacing:-.04em}
+.journal{background:#f3f2ed;color:#202420;pointer-events:auto}
+.journal-scroll{position:absolute;inset:0;overflow-y:auto;overscroll-behavior:contain;scroll-behavior:smooth;pointer-events:auto}
+.journal-cover{min-height:100vh;padding:15vh 7% 16vh;display:flex;flex-direction:column;justify-content:space-between}
+.journal-label,.journal-kicker{font:500 11px 'Montserrat Alternates',Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase}
+.journal .journal-cover h1{position:static;font:400 clamp(90px,16vw,230px)/.72 'Ballet',cursive;letter-spacing:0;margin:0;max-width:100%}
+.journal-cover-note{align-self:flex-end;font:14px/1.7 'Montserrat Alternates',Arial,sans-serif!important}
+.journal-spread{min-height:80vh;padding:14vh 8%;display:grid;grid-template-columns:1fr 1fr;gap:12%;align-items:start;background:#e2e7e0}
+.journal h2{font:400 clamp(55px,8vw,120px)/.9 'Ballet',cursive;letter-spacing:0;margin:40px 0}
+.journal-prose{padding-top:12vh;max-width:540px}.journal-prose p{font:clamp(17px,1.6vw,23px)/1.75 Arial,sans-serif;margin:0 0 1.4em}
+.journal-image{background:#f3f2ed;padding:10vh 7%}.journal-image img{display:block;width:100%;height:auto}.journal-image p{font:12px 'Montserrat Alternates',Arial,sans-serif;margin:20px 0 0}
+.journal-inverse{background:#273c38;color:#f5f5ee}.journal-end{min-height:75vh}
+.journal-end,.journal-end div,.journal-end button{pointer-events:auto}
+.journal-end div{display:flex;flex-wrap:wrap;gap:25px}.journal-end button{color:inherit}
+.journal-end{padding:14vh 8% 22vh;background:#f3f2ed}
+.journal~*{}body[data-page=journal] header,body[data-page=journal] footer{background:#f3f2edec}
+@media(max-width:700px){.journal-cover{padding:17vh 8% 23vh}.journal .journal-cover h1{font-size:clamp(80px,22vw,125px)}.journal-cover-note{align-self:flex-start}.journal-spread{grid-template-columns:1fr;gap:0;padding:12vh 8%}.journal-prose{padding-top:0}.journal h2{font-size:80px}.journal-image{padding:8vh 8%}.journal-end{padding:12vh 8% 25vh}}
+@media(prefers-reduced-motion:reduce){.journal-scroll{scroll-behavior:auto}}
+.journal-books{padding:13vh 8%;background:#d9ded8;color:#1a211e}
+.journal-books h2{font-size:clamp(75px,11vw,160px);margin:35px 0}
+.books-intro{max-width:460px;font:16px/1.7 Arial,sans-serif!important;margin:0 0 60px}
+.book-list{border-top:1px solid #34463e}
+.book-list a{display:flex;align-items:center;justify-content:space-between;gap:20px;color:inherit;text-decoration:none;border-bottom:1px solid #34463e;padding:25px 0;transition:padding .3s,background .3s}
+.book-list a:hover{padding-left:16px;background:#c9d3cb}
+.book-list a span{font:400 clamp(29px,4vw,56px)/1.1 Arial,sans-serif;letter-spacing:-.04em}
+.book-list small{display:block;font:13px/1.5 'Montserrat Alternates',Arial,sans-serif;letter-spacing:0;margin-top:10px}
+.book-list b{font:500 13px 'Montserrat Alternates',Arial,sans-serif;white-space:nowrap}
+.journal-source{font-size:13px!important;opacity:.75}
+@media(max-width:700px){.journal-books{padding:10vh 8%}.journal-books h2{font-size:85px}.books-intro{margin-bottom:35px}.book-list a{padding:20px 0}}
