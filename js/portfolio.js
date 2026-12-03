@@ -2,35 +2,39 @@
 
 const photoStudies = {
   stain: {
-    intro: 'Water leaves a dark edge where it dries into the paper.',
+    intro: 'Pale mineral lines mark where water ran down the wall.',
     scene: 'stains',
+    film: 'Drawing in wet sand',
     stills: [
       {file: 'surface.jpg', caption: 'Residue on a dark surface', alt: 'Pale mineral traces on the edge of a dark surface'},
-      {file: 'stains.png', caption: 'Paper study, detail', alt: 'Close view of overlapping water rings and pigment', crop: 'paper'}
+      {file: 'damp-wall.webp', caption: 'Damp plaster', alt: 'A band of staining and chipped plaster along the base of a wall'}
     ]
   },
   footprint: {
     intro: 'A wet step stays visible for a moment after the foot has lifted.',
     scene: 'footprints',
+    film: 'A puddle underfoot',
     stills: [
       {file: 'footprints-snow.jpg', caption: 'Footprints in snow', alt: 'Several shoe prints crossing a thin layer of snow'},
-      {file: 'footprints.jpg', caption: 'Concrete, detail', alt: 'Close view of a drying bare footprint on concrete', crop: 'concrete'}
+      {file: 'paving-closeup.webp', caption: 'Wet paving', alt: 'Blue reflections in the water between rough paving stones'}
     ]
   },
   tears: {
     intro: 'On glass, small drops gather until they are heavy enough to run.',
     scene: 'tears',
+    film: 'Water on glass',
     stills: [
-      {file: 'glass.jpg', caption: 'Condensation, detail', alt: 'Close view of narrow water trails across misted glass', crop: 'glass'},
-      {file: 'drops.jpg', caption: 'Water on metal', alt: 'Light reflected in beads of water on brushed metal'}
+      {file: 'glass.jpg', caption: 'Condensation', alt: 'Close view of narrow water trails across misted glass'},
+      {file: 'dark-runoff.webp', caption: 'Runoff', alt: 'Dark drips streaking down a pale wall'}
     ]
   },
   rain: {
-    intro: 'A drop lands, catches the light, and changes the surface beneath it.',
+    intro: 'Rain collects in the gaps between stones and catches the light.',
     scene: 'rain',
+    film: 'Falling water',
     stills: [
-      {file: 'drops.jpg', caption: 'Beads of water, detail', alt: 'Close view of individual water drops on brushed metal', crop: 'metal'},
-      {file: 'glass.jpg', caption: 'Water trails', alt: 'Tracks left by drops on a window'}
+      {file: 'ripple-study.webp', caption: 'Ripples', alt: 'Concentric ripples crossing a dark stone surface'},
+      {file: 'shallow-light.webp', caption: 'Shallow water', alt: 'Sunlight refracted through shallow water onto sand'}
     ]
   }
 };
@@ -50,7 +54,9 @@ function setupPortfolio(showPage) {
   const intro = work.querySelector('#work-intro');
   const cover = work.querySelector('.work-cover');
   const stills = work.querySelector('.work-stills');
-  const video = work.querySelector('video');
+  const film = work.querySelector('.work-film');
+  const filmCaption = film.querySelector('figcaption');
+  const video = film.querySelector('video');
   const interactive = work.querySelector('.work-interactive');
   const clock = document.querySelector('#local-time');
   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
@@ -135,7 +141,6 @@ function setupPortfolio(showPage) {
       const figure = document.createElement('figure');
       const frame = document.createElement('div');
       frame.className = 'work-still-frame';
-      if (still.crop) frame.dataset.crop = still.crop;
       const photo = new Image();
       photo.loading = 'lazy';
       photo.alt = still.alt;
@@ -198,8 +203,15 @@ function setupPortfolio(showPage) {
     cover.src = source.currentSrc || source.src;
     cover.alt = source.alt;
     setStills(study);
-    video.poster = source.src;
-    video.src = 'assets/motion/' + slug + '.mp4';
+    film.hidden = !study.film;
+    if (study.film) {
+      filmCaption.textContent = study.film;
+      video.poster = `assets/motion/${slug}.jpg`;
+      video.src = `assets/motion/${slug}.mp4?v=2`;
+    } else if (video.hasAttribute('src')) {
+      video.removeAttribute('src');
+      video.load();
+    }
     interactive.dataset.scene = study.scene;
     showPage('work');
     work.scrollTop = 0;

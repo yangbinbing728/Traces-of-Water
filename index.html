@@ -8,8 +8,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Ballet:opsz@16..72&family=Limelight&family=Montserrat+Alternates:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
 <style>
-*{box-sizing:border-box}html,body{margin:0;height:100%;overflow:hidden}body{font-family:Arial,Helvetica,sans-serif;color:#202020;background:#fff}button,input,select{font:inherit;color:inherit}button,a{touch-action:manipulation}button{cursor:pointer;background:transparent;border:0}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:1px solid currentColor;outline-offset:5px}button:disabled{cursor:default;opacity:.4}a{color:inherit}#water{position:fixed;inset:0;width:100%;height:100%;touch-action:none}header{position:fixed;top:30px;left:4%;right:4%;z-index:3;display:flex;justify-content:flex-end;align-items:center}.brand{font-size:12px;letter-spacing:3px;padding:5px 0}header nav{display:flex;gap:25px}header nav button{font-size:12px;padding:8px 0}main{position:fixed;inset:0;pointer-events:none}.page{position:absolute;inset:0;opacity:0;visibility:hidden;transform:translateY(35px);transition:opacity .55s,transform .9s,visibility .9s}.page.active{visibility:visible;opacity:1;transform:none}.page h1{position:absolute;left:7%;top:23%;margin:0;font:normal clamp(64px,11vw,166px)/.94 Arial,Helvetica,sans-serif;letter-spacing:-.055em}.page p{font-size:16px;line-height:1.75}.word{display:inline-block;white-space:nowrap}.char{display:inline-block;white-space:pre;opacity:0;transform:translateY(12px);transition:opacity .8s,transform 1s}.active .char{opacity:1;transform:none}.home h1{top:27%;font-size:clamp(80px,15vw,220px)}.intro{position:absolute;left:61%;top:58%;width:28%;pointer-events:auto}.text-button{padding:10px 0;border-bottom:1px solid currentColor;font-size:13px}.explore h1,.gallery h1,.create h1,.about h1{top:17%;font-size:clamp(52px,7vw,100px)}.choices{position:absolute;left:7%;right:7%;top:43%;display:grid;grid-template-columns:repeat(4,1fr);gap:25px;pointer-events:auto}.choice{text-align:left;padding:0}.choice canvas{display:block;width:100%;aspect-ratio:1.3;background:#f6f7f6}.choice span{display:block;font:normal 25px Arial,Helvetica,sans-serif;margin-top:15px}.choice:hover canvas{transform:translateY(-5px);transition:transform .4s}.scene h1{top:auto;bottom:23%;pointer-events:none}.create h1{pointer-events:none;font-size:clamp(45px,6vw,88px)}.create-tools{position:absolute;left:7%;top:43%;width:210px;display:grid;gap:20px;pointer-events:auto}.create-tools label{font-size:12px;display:grid;gap:9px}.create-tools input,.create-tools select{border:0;border-bottom:1px solid #aaa;background:transparent;padding:9px 0;border-radius:0;min-width:0}.create-tools input[type=color]{height:35px;width:50px;border:0;padding:0}.create-tools small{font-size:11px;line-height:1.6}footer{position:fixed;z-index:3;bottom:25px;left:4%;right:4%;display:flex;justify-content:space-between;align-items:center;gap:30px}#hint{font-size:11px;line-height:1.7;max-width:380px}footer nav{display:flex;gap:20px}footer button{font-size:11px;padding:8px 0}button.current{text-decoration:underline;text-underline-offset:6px}.about-copy{position:absolute;left:51%;top:35%;width:39%;max-height:47%;overflow:auto;pointer-events:auto}.gallery-list{position:absolute;left:7%;right:7%;top:38%;bottom:16%;overflow:auto;pointer-events:auto;display:grid;grid-template-columns:repeat(3,1fr);gap:24px;align-content:start}.art-card{padding:0;text-align:left}.art-card canvas{width:100%;display:block;background:white;border:1px solid #eee}.art-card span{font-size:12px;display:block;padding-top:10px}.gallery-controls{position:absolute;left:7%;bottom:10%;pointer-events:auto;display:flex;gap:25px;align-items:center}.status{font-size:12px;line-height:1.6;max-width:460px}.gallery-list>.status{grid-column:1/-1}.art-layout{position:absolute;left:7%;right:7%;top:20%;bottom:17%;display:grid;grid-template-columns:2fr 1fr;gap:6%;align-items:center;pointer-events:auto}#artwork{width:100%;border:1px solid #eee}.art-layout h1{position:static;font-size:clamp(35px,5vw,64px)}.art-layout p{font-size:13px}#art-link{word-break:break-all;font-size:12px}body.waiting header,body.waiting footer{visibility:hidden}
-@media(max-width:700px){header{top:20px;left:6%;right:6%}header nav{gap:15px}.brand{font-size:10px;letter-spacing:2px}.page h1{font-size:70px}.home h1{top:25%;font-size:100px}.intro{left:8%;top:61%;width:75%}.intro p{font-size:14px}.choices{top:34%;grid-template-columns:repeat(2,1fr);gap:22px 18px}.choice canvas{aspect-ratio:1.8}.choice span{font-size:20px;margin-top:8px}.explore h1,.gallery h1,.about h1{top:16%;font-size:58px}footer{left:6%;right:6%;bottom:17px;display:block}footer nav{margin-top:10px;gap:0;justify-content:space-between}footer button{font-size:10px}#hint{font-size:10px;min-height:17px}.create h1{top:15%;font-size:45px}.create-tools{top:auto;bottom:21%;width:86%;grid-template-columns:1fr 1fr;gap:12px 20px}.create-tools label{font-size:11px}.create-tools small{grid-column:1/-1}.create-tools .status{grid-column:1/-1}.about-copy{top:31%;left:8%;width:84%;max-height:47%}.about-copy p{font-size:15px}.gallery-list{top:30%;bottom:22%;grid-template-columns:repeat(2,1fr);gap:20px 12px}.gallery-controls{bottom:15%;right:7%;gap:15px}.gallery-controls .status{font-size:10px}.art-layout{top:20%;bottom:22%;display:block;overflow:auto}.art-layout h1{font-size:36px;margin-top:20px}.art-layout p{margin:12px 0}.scene h1{font-size:70px;bottom:26%}}
+*{box-sizing:border-box}html,body{margin:0;height:100%;overflow:hidden}body{font-family:Arial,Helvetica,sans-serif;color:#202020;background:#fff}button,input,select{font:inherit;color:inherit}button,a{touch-action:manipulation}button{cursor:pointer;background:transparent;border:0}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:1px solid currentColor;outline-offset:5px}button:disabled{cursor:default;opacity:.4}a{color:inherit}#water{position:fixed;inset:0;width:100%;height:100%;touch-action:none}header{position:fixed;top:30px;left:4%;right:4%;z-index:3;display:flex;justify-content:flex-end;align-items:center}.brand{font-size:12px;letter-spacing:3px;padding:5px 0}header nav{display:flex;gap:25px}header nav button{font-size:12px;padding:8px 0}main{position:fixed;inset:0;pointer-events:none}.page{position:absolute;inset:0;opacity:0;visibility:hidden;transform:translateY(35px);transition:opacity .55s,transform .9s,visibility .9s}.page.active{visibility:visible;opacity:1;transform:none}.page h1{position:absolute;left:7%;top:23%;margin:0;font:normal clamp(64px,11vw,166px)/.94 Arial,Helvetica,sans-serif;letter-spacing:-.055em}.page p{font-size:16px;line-height:1.75}.word{display:inline-block;white-space:nowrap}.char{display:inline-block;white-space:pre;opacity:0;transform:translateY(12px);transition:opacity .8s,transform 1s}.active .char{opacity:1;transform:none}.home h1{top:27%;font-size:clamp(80px,15vw,220px)}.intro{position:absolute;left:61%;top:58%;width:28%;pointer-events:auto}.text-button{padding:10px 0;border-bottom:1px solid currentColor;font-size:13px}.explore h1,.gallery h1,.create h1,.about h1{top:17%;font-size:clamp(52px,7vw,100px)}.choices{position:absolute;left:7%;right:7%;top:43%;display:grid;grid-template-columns:repeat(4,1fr);gap:25px;pointer-events:auto}.choice{text-align:left;padding:0}.choice canvas{display:block;width:100%;aspect-ratio:1.3;background:#f6f7f6}.choice span{display:block;font:normal 25px Arial,Helvetica,sans-serif;margin-top:15px}.choice:hover canvas{transform:translateY(-5px);transition:transform .4s}.scene h1{top:auto;bottom:23%;pointer-events:none}.create h1{pointer-events:none;font-size:clamp(45px,6vw,88px)}.create-tools{position:absolute;left:7%;top:43%;width:210px;display:grid;gap:20px;pointer-events:auto}.create-tools label{font-size:12px;display:grid;gap:9px}.create-tools input,.create-tools select{border:0;border-bottom:1px solid #aaa;background:transparent;padding:9px 0;border-radius:0;min-width:0}.create-tools input[type=color]{height:35px;width:50px;border:0;padding:0}.create-tools small{font-size:11px;line-height:1.6}footer{position:fixed;z-index:3;bottom:25px;left:4%;right:4%;display:flex;justify-content:space-between;align-items:center;gap:30px}#hint{font-size:11px;line-height:1.7;max-width:380px}footer nav{display:flex;gap:20px}footer button{font-size:11px;padding:8px 0}button.current{text-decoration:underline;text-underline-offset:6px}.gallery-list{position:absolute;left:7%;right:7%;top:38%;bottom:16%;overflow:auto;pointer-events:auto;display:grid;grid-template-columns:repeat(3,1fr);gap:24px;align-content:start}.art-card{padding:0;text-align:left}.art-card canvas{width:100%;display:block;background:white;border:1px solid #eee}.art-card span{font-size:12px;display:block;padding-top:10px}.gallery-controls{position:absolute;left:7%;bottom:10%;pointer-events:auto;display:flex;gap:25px;align-items:center}.status{font-size:12px;line-height:1.6;max-width:460px}.gallery-list>.status{grid-column:1/-1}.art-layout{position:absolute;left:7%;right:7%;top:20%;bottom:17%;display:grid;grid-template-columns:2fr 1fr;gap:6%;align-items:center;pointer-events:auto}#artwork{width:100%;border:1px solid #eee}.art-layout h1{position:static;font-size:clamp(35px,5vw,64px)}.art-layout p{font-size:13px}#art-link{word-break:break-all;font-size:12px}body.waiting header,body.waiting footer{visibility:hidden}
+@media(max-width:700px){header{top:20px;left:6%;right:6%}header nav{gap:15px}.brand{font-size:10px;letter-spacing:2px}.page h1{font-size:70px}.home h1{top:25%;font-size:100px}.intro{left:8%;top:61%;width:75%}.intro p{font-size:14px}.choices{top:34%;grid-template-columns:repeat(2,1fr);gap:22px 18px}.choice canvas{aspect-ratio:1.8}.choice span{font-size:20px;margin-top:8px}.explore h1,.gallery h1,.about h1{top:16%;font-size:58px}footer{left:6%;right:6%;bottom:17px;display:block}footer nav{margin-top:10px;gap:0;justify-content:space-between}footer button{font-size:10px}#hint{font-size:10px;min-height:17px}.create h1{top:15%;font-size:45px}.create-tools{top:auto;bottom:21%;width:86%;grid-template-columns:1fr 1fr;gap:12px 20px}.create-tools label{font-size:11px}.create-tools small{grid-column:1/-1}.create-tools .status{grid-column:1/-1}.gallery-list{top:30%;bottom:22%;grid-template-columns:repeat(2,1fr);gap:20px 12px}.gallery-controls{bottom:15%;right:7%;gap:15px}.gallery-controls .status{font-size:10px}.art-layout{top:20%;bottom:22%;display:block;overflow:auto}.art-layout h1{font-size:36px;margin-top:20px}.art-layout p{margin:12px 0}.scene h1{font-size:70px;bottom:26%}}
 @media(prefers-reduced-motion:reduce){.page,.char{transition:none!important;transform:none!important}}
 #glass-scene{position:fixed;inset:0;width:100%;height:100%;border:0;z-index:1;pointer-events:none}main{z-index:2}
 /* Quiet editorial details, with motion reserved for entry and interaction. */
@@ -31,7 +31,7 @@ header nav button:hover::after,footer nav button:hover::after{transform:scaleX(1
 @media(max-width:700px){.rain-caption{top:20%;right:8%;max-width:185px}.rain-page h1{bottom:28%;font-size:120px}.rain-edge{bottom:24%}}
 @media(prefers-reduced-motion:reduce){.rain-caption,.rain-edge,.choice canvas,header nav button::after,footer nav button::after{transition:none;transform:none}.rain-caption{opacity:1}}
 </style>
-<link rel="stylesheet" href="design.css?v=2">
+<link rel="stylesheet" href="design.css?v=4">
 </head>
 <body class="waiting">
 <iframe id="glass-scene" src="studies/glass/index.html?embed=1" title="Glass water material" aria-hidden="true" tabindex="-1" hidden></iframe>
@@ -83,7 +83,7 @@ header nav button:hover::after,footer nav button:hover::after{transform:scaleX(1
             <li class="photo-slot">
               <button class="photo-tile" type="button" data-work="stain">
                 <span class="photo-label"><span class="photo-title">Stain</span><span aria-hidden="true">↗</span></span>
-                <span class="photo-frame"><img src="assets/photos/stains.png" alt="Overlapping grey water rings on paper" fetchpriority="high"></span>
+                <span class="photo-frame"><img src="assets/photos/mineral-lines.webp" alt="Pale mineral trails running down concrete" fetchpriority="high"></span>
               </button>
             </li>
             <li class="photo-slot">
@@ -95,13 +95,13 @@ header nav button:hover::after,footer nav button:hover::after{transform:scaleX(1
             <li class="photo-slot">
               <button class="photo-tile" type="button" data-work="tears">
                 <span class="photo-label"><span class="photo-title">Tears</span><span aria-hidden="true">↗</span></span>
-                <span class="photo-frame"><img src="assets/photos/glass.jpg" alt="Condensation and water trails on glass"></span>
+                <span class="photo-frame"><img src="assets/photos/rain-window.webp" alt="Water running down a window and pooling on the sill"></span>
               </button>
             </li>
             <li class="photo-slot">
               <button class="photo-tile" type="button" data-work="rain">
                 <span class="photo-label"><span class="photo-title">Rain</span><span aria-hidden="true">↗</span></span>
-                <span class="photo-frame"><img src="assets/photos/drops.jpg" alt="Water beads reflecting light on brushed metal"></span>
+                <span class="photo-frame"><img src="assets/photos/rain-pavement.webp" alt="A puddle reflecting light between dark paving stones"></span>
               </button>
             </li>
           </ul>
@@ -128,7 +128,7 @@ header nav button:hover::after,footer nav button:hover::after{transform:scaleX(1
     </div>
     <div class="work-media">
       <div class="work-stills"></div>
-      <figure class="work-film">
+      <figure class="work-film" hidden>
         <figcaption id="work-film-caption">Motion study</figcaption>
         <video controls muted playsinline preload="none" aria-labelledby="work-film-caption"></video>
       </figure>
@@ -147,20 +147,67 @@ header nav button:hover::after,footer nav button:hover::after{transform:scaleX(1
 <section class="page scene rain-page" data-name="rain"><h1>Rain</h1></section>
 <section class="page create" data-name="create"><h1>Leave a trace</h1><form class="create-tools" id="publish-form"><label>Mark<select id="mark-type"><option value="stains">Stain</option><option value="footprints">Footprint</option><option value="tears">Tear</option><option value="rain">Ripple</option></select></label><label>Color<input type="color" id="color" value="#779daa"></label><label>Nickname · optional<input id="nickname" maxlength="30" autocomplete="nickname" placeholder="Anonymous"></label><button class="text-button" id="publish" type="submit">Publish trace →</button><small>Your marks and nickname will be visible to everyone when you publish.</small><button class="text-button" type="button" id="download-draft">Download draft</button><p class="status" id="publish-status" role="status"></p></form></section>
 <section class="page gallery" data-name="gallery"><h1>Collected traces</h1><div class="gallery-list" id="gallery-list" aria-live="polite"></div><div class="gallery-controls"><button class="text-button" id="refresh">Refresh</button><button class="text-button" id="more" hidden>Load more</button><span id="gallery-status" class="status" role="status"></span></div></section>
-<section class="page journal" data-name="journal" aria-label="The book"><div class="journal-scroll" tabindex="0"><div class="journal-cover"><p class="journal-label">TRACES OF WATER · BINBING YANG</p><h1>Traces<br>of Water</h1><p class="journal-cover-note">Three books about water,<br>looking, and the things we overlook.<br><br>Scroll to read ↓</p></div>
+<section class="page journal" data-name="journal" aria-labelledby="journal-title">
+  <div class="journal-scroll" tabindex="0" aria-label="Books and project notes">
+    <div class="journal-library">
+      <h1 id="journal-title">The books</h1>
+      <div class="book-shelf">
+        <button class="book-card" type="button" data-edition="traces-of-water" data-pages="48" aria-haspopup="dialog" aria-controls="book-reader">
+          <img src="assets/books/pages/traces-of-water/01.webp?v=2" width="1320" height="1760" loading="lazy" alt="">
+          <span class="book-card-caption"><span class="book-card-title">Traces of Water</span><span aria-hidden="true">↗</span></span>
+        </button>
+        <button class="book-card" type="button" data-edition="photo" data-pages="28" aria-haspopup="dialog" aria-controls="book-reader">
+          <img src="assets/books/pages/photo/01.webp" width="1320" height="1760" loading="lazy" alt="">
+          <span class="book-card-caption"><span class="book-card-title">Images</span><span aria-hidden="true">↗</span></span>
+        </button>
+        <button class="book-card" type="button" data-edition="words" data-pages="24" aria-haspopup="dialog" aria-controls="book-reader">
+          <img src="assets/books/pages/words/01.webp" width="1320" height="1760" loading="lazy" alt="">
+          <span class="book-card-caption"><span class="book-card-title">Words</span><span aria-hidden="true">↗</span></span>
+        </button>
+      </div>
+    </div>
 <div class="journal-spread"><div><p class="journal-kicker">The project</p><h2>Water<br>within reach</h2></div><div class="journal-prose"><p>Turning on the tap is such a familiar gesture that I rarely think about what makes it possible. Traces of Water begins with that habit and asks what happens when water is harder to reach.</p><p>Through photographs, artists’ work and published accounts, I bring these questions back to the ordinary acts of cooking, washing and drinking that first made me think about my own access to water.</p></div></div>
-<div class="journal-books"><p class="journal-kicker">The books</p><h2>Three ways<br>to begin.</h2><p class="books-intro">One project, approached through research, photographs and words. Choose a book to read the original PDF.</p><div class="book-list"><a href="assets/books/traces-of-water.pdf" target="_blank" rel="noopener"><span>Traces of Water<small>Research, photographs and stories</small></span><b>Read ↗</b></a><a href="assets/books/photo.pdf" target="_blank" rel="noopener"><span>Photo<small>A sequence of images</small></span><b>Read ↗</b></a><a href="assets/books/words.pdf" target="_blank" rel="noopener"><span>Words<small>Notes on making the books</small></span><b>Read ↗</b></a></div></div>
 <div class="journal-image"><img src="assets/water-contact-strip.png" alt="A study of water marks and surfaces"><p>Water, surface, time.</p></div>
 <div class="journal-spread journal-inverse"><div><p class="journal-kicker">An artist’s work</p><h2>Hiroshi<br>Sugimoto</h2><p>Seascapes</p></div><div class="journal-prose"><p>The horizon runs through the centre of both photographs. Once I recognise that shared structure, I begin to notice differences that were less apparent at first. A darker stretch of water gives one image more weight. In the other, the relation between sea and sky asks for a slightly different kind of attention.</p><p>Keeping the composition consistent gives those differences time to register.</p><p class="journal-source">From <em>Traces of Water</em>, discussing Hiroshi Sugimoto’s <em>Seascapes</em>.</p></div></div>
 <div class="journal-spread"><div><p class="journal-kicker">From Words</p><h2>Looking<br>again</h2></div><div class="journal-prose"><p>When I finish washing up, I sometimes stop before wiping the sink. I watch the reflection break apart as the last of the water runs away. It only lasts a few seconds. Before making this book, I would have reached for the cloth without looking.</p><p>A photograph gives me somewhere to return when the mark itself has faded. Looking at it later also makes me think about the parts I didn’t see: what the pavement looked like before the water gathered and how long the outline remained after I walked past.</p></div></div>
 <div class="journal-end"><p class="journal-kicker">Continue exploring</p><h2>Look closer.</h2><div><button class="text-button" data-page="explore">Explore the water →</button><button class="text-button" data-page="gallery">Visit the collection →</button><button class="text-button" data-page="about">About the project →</button></div></div></div></section>
-<section class="page about" data-name="about"><h1>About</h1><div class="about-copy"><p>I started Water Traces by noticing the marks water leaves in everyday life: a spill on a table, wet footprints, tears on a face, and rain hitting the ground.</p><p>This website brings those moments together. You can explore each kind of mark, make your own composition, and add it to a shared collection.</p><p>The collection grows with the people who visit. Each published trace has its own page, so its creator can return to it and share it with someone else.</p></div></section>
+<section class="page about" data-name="about" aria-label="About Traces of Water">
+  <div class="about-scroll" tabindex="0" aria-label="About the project">
+    <div class="about-layout">
+      <h1>I look for what water leaves behind.</h1>
+      <img class="about-photo" src="assets/photos/pavement-light.webp" width="1279" height="1706" alt="Late light on wet pavement beside a dark blue wall" loading="lazy">
+      <div class="about-note">
+        <p>I began with the water left in the kitchen sink after washing up. I started looking for those same brief changes in puddles and on glass.</p>
+        <p>This site brings those photographs together with three books about the marks water leaves and what it takes to have it within reach. You can also make a trace of your own.</p>
+        <button class="about-books" type="button" data-page="journal">The books <span aria-hidden="true">↗</span></button>
+      </div>
+    </div>
+  </div>
+</section>
 <section class="page" data-name="art"><div class="art-layout"><canvas id="artwork" width="1000" height="700"></canvas><div><h1>Your trace</h1><p id="art-author"></p><p id="art-status" class="status" role="status"></p><p><button class="text-button" id="download">Download image</button></p><p><a id="art-link" hidden>Open public link</a></p><p><button class="text-button" data-page="gallery">Back to collection →</button></p></div></div></section>
 </main>
+<dialog class="book-reader" id="book-reader" aria-labelledby="reader-title">
+  <div class="reader-top">
+    <h2 id="reader-title">The book</h2>
+    <div class="reader-actions">
+      <button class="reader-zoom" type="button" aria-controls="reader-stage">Zoom in</button>
+      <button class="reader-close" type="button" autofocus>Close <span aria-hidden="true">×</span></button>
+    </div>
+  </div>
+  <div class="reader-stage" id="reader-stage" tabindex="0" aria-label="Book pages">
+    <div class="reader-pages"></div>
+  </div>
+  <div class="reader-controls" aria-label="Turn pages">
+    <button class="reader-prev" type="button" aria-label="Previous page"><span aria-hidden="true">←</span></button>
+    <output class="reader-position" aria-live="polite" aria-atomic="true"></output>
+    <button class="reader-next" type="button" aria-label="Next page"><span aria-hidden="true">→</span></button>
+  </div>
+</dialog>
 <footer><nav aria-label="Page navigation"><button data-page="home">Home</button><button data-page="explore">Explore</button><button data-page="create">Leave a trace</button><button data-page="gallery">Collection</button></nav></footer>
 <script src="js/materials.js"></script>
 <script src="js/rain.js"></script>
-<script src="js/portfolio.js?v=2"></script>
+<script src="js/portfolio.js?v=4"></script>
+<script src="js/reader.js?v=2"></script>
 <script>
 'use strict';
 // Set this to the deployed backend URL. Do not put account secrets here.
@@ -221,6 +268,11 @@ function go(name) {
 
   document.body.style.color = name === 'rain' ? '#eff5f5' : '#202020';
   portfolio.pageChanged(name);
+  if (name === 'about' || name === 'journal') {
+    const scroller = $(`.${name}-scroll`);
+    scroller.scrollTop = 0;
+    scroller.focus({preventScroll: true});
+  }
   if (name === 'gallery') loadGallery(true);
   if (name === 'stains') {
     add('stains', W * .68, H * .4, ink[0]);
@@ -228,7 +280,7 @@ function go(name) {
   }
 }
 
-$$('.page:not(.portfolio-page) h1').forEach(h=>{const nodes=[...h.childNodes];h.replaceChildren();for(const node of nodes){if(node.nodeName==='BR'){h.append(document.createElement('br'));continue}for(const word of node.textContent.split(/(\s+)/)){if(!word.trim()){h.append(document.createTextNode(word));continue}const group=document.createElement('span');group.className='word';for(const char of word){const span=document.createElement('span');span.className='char';span.textContent=char;span.style.transitionDelay=reduced?'0s':`${Math.random()*.45}s`;group.append(span)}h.append(group)}}});
+$$('.page:not(.portfolio-page):not(.about):not(.journal) h1').forEach(h=>{const nodes=[...h.childNodes];h.replaceChildren();for(const node of nodes){if(node.nodeName==='BR'){h.append(document.createElement('br'));continue}for(const word of node.textContent.split(/(\s+)/)){if(!word.trim()){h.append(document.createTextNode(word));continue}const group=document.createElement('span');group.className='word';for(const char of word){const span=document.createElement('span');span.className='char';span.textContent=char;span.style.transitionDelay=reduced?'0s':`${Math.random()*.45}s`;group.append(span)}h.append(group)}}});
 $$('[data-page]').forEach(b=>b.onclick=()=>go(b.dataset.page));
 function enter() {
   if (entered) return;
@@ -297,12 +349,12 @@ menu.addEventListener('keydown',e=>{if(e.key==='Escape'){e.preventDefault();clos
 const portfolio = setupPortfolio(go);
 function change(direction){const i=order.indexOf(page);if(i>=0)go(order[Math.max(0,Math.min(order.length-1,i+direction))])}
 function usesNativeScroll() {
-  return page === 'home' || page === 'work';
+  return page === 'home' || page === 'work' || page === 'about' || page === 'journal';
 }
 
 addEventListener('wheel', event => {
   if (!menu.hidden || !entered || usesNativeScroll()) return;
-  if (event.target.closest('input,select,.gallery-list,.about-copy,.art-layout,.journal-scroll')) return;
+  if (event.target.closest('input,select,.gallery-list,.art-layout')) return;
   event.preventDefault();
   const now = performance.now();
   const gap = now - lastWheel;
