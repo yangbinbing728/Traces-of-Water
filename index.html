@@ -6,28 +6,12 @@
 <title>Water Traces</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Ballet:opsz@16..72&family=Montserrat+Alternates:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Ballet:opsz@16..72&family=Limelight&family=Montserrat+Alternates:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
 <style>
-*{box-sizing:border-box}html,body{margin:0;height:100%;overflow:hidden}body{font-family:Arial,Helvetica,sans-serif;color:#202020;background:#fff}button,input,select{font:inherit;color:inherit}button,a{touch-action:manipulation}button{cursor:pointer;background:transparent;border:0}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:1px solid currentColor;outline-offset:5px}button:disabled{cursor:default;opacity:.4}a{color:inherit}#water{position:fixed;inset:0;width:100%;height:100%;touch-action:none}header{position:fixed;top:30px;left:4%;right:4%;z-index:3;display:flex;justify-content:flex-end;align-items:center}.brand{font-size:12px;letter-spacing:3px;padding:5px 0}header nav{display:flex;gap:25px}header nav button{font-size:12px;padding:8px 0}main{position:fixed;inset:0;pointer-events:none}.page{position:absolute;inset:0;opacity:0;visibility:hidden;transform:translateY(35px);transition:opacity .55s,transform .9s,visibility .9s}.page.active{visibility:visible;opacity:1;transform:none}.page h1{position:absolute;left:7%;top:23%;margin:0;font:normal clamp(64px,11vw,166px)/.94 Arial,Helvetica,sans-serif;letter-spacing:-.055em}.page p{font-size:16px;line-height:1.75}.word{display:inline-block;white-space:nowrap}.char{display:inline-block;white-space:pre;opacity:0;transform:translateY(12px);transition:opacity .8s,transform 1s}.active .char{opacity:1;transform:none}.home h1{top:27%;font-size:clamp(80px,15vw,220px)}.intro{position:absolute;left:61%;top:58%;width:28%;pointer-events:auto}.text-button{padding:10px 0;border-bottom:1px solid currentColor;font-size:13px}.explore h1,.gallery h1,.create h1,.about h1{top:17%;font-size:clamp(52px,7vw,100px)}.choices{position:absolute;left:7%;right:7%;top:43%;display:grid;grid-template-columns:repeat(4,1fr);gap:25px;pointer-events:auto}.choice{text-align:left;padding:0}.choice canvas{display:block;width:100%;aspect-ratio:1.3;background:#f6f7f6}.choice span{display:block;font:normal 25px Arial,Helvetica,sans-serif;margin-top:15px}.choice:hover canvas{transform:translateY(-5px);transition:transform .4s}.scene h1{top:auto;bottom:23%;pointer-events:none}.create h1{pointer-events:none;font-size:clamp(45px,6vw,88px)}.create-tools{position:absolute;left:7%;top:43%;width:210px;display:grid;gap:20px;pointer-events:auto}.create-tools label{font-size:12px;display:grid;gap:9px}.create-tools input,.create-tools select{border:0;border-bottom:1px solid #aaa;background:transparent;padding:9px 0;border-radius:0;min-width:0}.create-tools input[type=color]{height:35px;width:50px;border:0;padding:0}.create-tools small{font-size:11px;line-height:1.6}footer{position:fixed;z-index:3;bottom:25px;left:4%;right:4%;display:flex;justify-content:space-between;align-items:center;gap:30px}#hint{font-size:11px;line-height:1.7;max-width:380px}footer nav{display:flex;gap:20px}footer button{font-size:11px;padding:8px 0}button.current{text-decoration:underline;text-underline-offset:6px}.about-copy{position:absolute;left:51%;top:35%;width:39%;max-height:47%;overflow:auto;pointer-events:auto}.gallery-list{position:absolute;left:7%;right:7%;top:38%;bottom:16%;overflow:auto;pointer-events:auto;display:grid;grid-template-columns:repeat(3,1fr);gap:24px;align-content:start}.art-card{padding:0;text-align:left}.art-card canvas{width:100%;display:block;background:white;border:1px solid #eee}.art-card span{font-size:12px;display:block;padding-top:10px}.gallery-controls{position:absolute;left:7%;bottom:10%;pointer-events:auto;display:flex;gap:25px;align-items:center}.status{font-size:12px;line-height:1.6;max-width:460px}.gallery-list>.status{grid-column:1/-1}.art-layout{position:absolute;left:7%;right:7%;top:20%;bottom:17%;display:grid;grid-template-columns:2fr 1fr;gap:6%;align-items:center;pointer-events:auto}#artwork{width:100%;border:1px solid #eee}.art-layout h1{position:static;font-size:clamp(35px,5vw,64px)}.art-layout p{font-size:13px}#art-link{word-break:break-all;font-size:12px}#gate{position:fixed;inset:0;background:white;z-index:10;display:grid;place-items:center;transition:opacity 1s,visibility 1s}#gate.closed{opacity:0;visibility:hidden;pointer-events:none}#enter{width:82px;height:82px;border:1px solid #bbb;border-radius:50%;font:normal 28px Arial,Helvetica,sans-serif;transition:transform .6s}#enter:hover{transform:scale(1.13)}body.waiting header,body.waiting footer{visibility:hidden}
+*{box-sizing:border-box}html,body{margin:0;height:100%;overflow:hidden}body{font-family:Arial,Helvetica,sans-serif;color:#202020;background:#fff}button,input,select{font:inherit;color:inherit}button,a{touch-action:manipulation}button{cursor:pointer;background:transparent;border:0}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:1px solid currentColor;outline-offset:5px}button:disabled{cursor:default;opacity:.4}a{color:inherit}#water{position:fixed;inset:0;width:100%;height:100%;touch-action:none}header{position:fixed;top:30px;left:4%;right:4%;z-index:3;display:flex;justify-content:flex-end;align-items:center}.brand{font-size:12px;letter-spacing:3px;padding:5px 0}header nav{display:flex;gap:25px}header nav button{font-size:12px;padding:8px 0}main{position:fixed;inset:0;pointer-events:none}.page{position:absolute;inset:0;opacity:0;visibility:hidden;transform:translateY(35px);transition:opacity .55s,transform .9s,visibility .9s}.page.active{visibility:visible;opacity:1;transform:none}.page h1{position:absolute;left:7%;top:23%;margin:0;font:normal clamp(64px,11vw,166px)/.94 Arial,Helvetica,sans-serif;letter-spacing:-.055em}.page p{font-size:16px;line-height:1.75}.word{display:inline-block;white-space:nowrap}.char{display:inline-block;white-space:pre;opacity:0;transform:translateY(12px);transition:opacity .8s,transform 1s}.active .char{opacity:1;transform:none}.home h1{top:27%;font-size:clamp(80px,15vw,220px)}.intro{position:absolute;left:61%;top:58%;width:28%;pointer-events:auto}.text-button{padding:10px 0;border-bottom:1px solid currentColor;font-size:13px}.explore h1,.gallery h1,.create h1,.about h1{top:17%;font-size:clamp(52px,7vw,100px)}.choices{position:absolute;left:7%;right:7%;top:43%;display:grid;grid-template-columns:repeat(4,1fr);gap:25px;pointer-events:auto}.choice{text-align:left;padding:0}.choice canvas{display:block;width:100%;aspect-ratio:1.3;background:#f6f7f6}.choice span{display:block;font:normal 25px Arial,Helvetica,sans-serif;margin-top:15px}.choice:hover canvas{transform:translateY(-5px);transition:transform .4s}.scene h1{top:auto;bottom:23%;pointer-events:none}.create h1{pointer-events:none;font-size:clamp(45px,6vw,88px)}.create-tools{position:absolute;left:7%;top:43%;width:210px;display:grid;gap:20px;pointer-events:auto}.create-tools label{font-size:12px;display:grid;gap:9px}.create-tools input,.create-tools select{border:0;border-bottom:1px solid #aaa;background:transparent;padding:9px 0;border-radius:0;min-width:0}.create-tools input[type=color]{height:35px;width:50px;border:0;padding:0}.create-tools small{font-size:11px;line-height:1.6}footer{position:fixed;z-index:3;bottom:25px;left:4%;right:4%;display:flex;justify-content:space-between;align-items:center;gap:30px}#hint{font-size:11px;line-height:1.7;max-width:380px}footer nav{display:flex;gap:20px}footer button{font-size:11px;padding:8px 0}button.current{text-decoration:underline;text-underline-offset:6px}.about-copy{position:absolute;left:51%;top:35%;width:39%;max-height:47%;overflow:auto;pointer-events:auto}.gallery-list{position:absolute;left:7%;right:7%;top:38%;bottom:16%;overflow:auto;pointer-events:auto;display:grid;grid-template-columns:repeat(3,1fr);gap:24px;align-content:start}.art-card{padding:0;text-align:left}.art-card canvas{width:100%;display:block;background:white;border:1px solid #eee}.art-card span{font-size:12px;display:block;padding-top:10px}.gallery-controls{position:absolute;left:7%;bottom:10%;pointer-events:auto;display:flex;gap:25px;align-items:center}.status{font-size:12px;line-height:1.6;max-width:460px}.gallery-list>.status{grid-column:1/-1}.art-layout{position:absolute;left:7%;right:7%;top:20%;bottom:17%;display:grid;grid-template-columns:2fr 1fr;gap:6%;align-items:center;pointer-events:auto}#artwork{width:100%;border:1px solid #eee}.art-layout h1{position:static;font-size:clamp(35px,5vw,64px)}.art-layout p{font-size:13px}#art-link{word-break:break-all;font-size:12px}body.waiting header,body.waiting footer{visibility:hidden}
 @media(max-width:700px){header{top:20px;left:6%;right:6%}header nav{gap:15px}.brand{font-size:10px;letter-spacing:2px}.page h1{font-size:70px}.home h1{top:25%;font-size:100px}.intro{left:8%;top:61%;width:75%}.intro p{font-size:14px}.choices{top:34%;grid-template-columns:repeat(2,1fr);gap:22px 18px}.choice canvas{aspect-ratio:1.8}.choice span{font-size:20px;margin-top:8px}.explore h1,.gallery h1,.about h1{top:16%;font-size:58px}footer{left:6%;right:6%;bottom:17px;display:block}footer nav{margin-top:10px;gap:0;justify-content:space-between}footer button{font-size:10px}#hint{font-size:10px;min-height:17px}.create h1{top:15%;font-size:45px}.create-tools{top:auto;bottom:21%;width:86%;grid-template-columns:1fr 1fr;gap:12px 20px}.create-tools label{font-size:11px}.create-tools small{grid-column:1/-1}.create-tools .status{grid-column:1/-1}.about-copy{top:31%;left:8%;width:84%;max-height:47%}.about-copy p{font-size:15px}.gallery-list{top:30%;bottom:22%;grid-template-columns:repeat(2,1fr);gap:20px 12px}.gallery-controls{bottom:15%;right:7%;gap:15px}.gallery-controls .status{font-size:10px}.art-layout{top:20%;bottom:22%;display:block;overflow:auto}.art-layout h1{font-size:36px;margin-top:20px}.art-layout p{margin:12px 0}.scene h1{font-size:70px;bottom:26%}}
-@media(prefers-reduced-motion:reduce){.page,.char,#gate,#enter{transition:none!important;transform:none!important}}
+@media(prefers-reduced-motion:reduce){.page,.char{transition:none!important;transform:none!important}}
 #glass-scene{position:fixed;inset:0;width:100%;height:100%;border:0;z-index:1;pointer-events:none}main{z-index:2}
-/* A bouncing entrance, with a short compression on contact. */
-#gate{overflow:hidden;background:#fafaf8;transition:opacity .65s,visibility .65s}
-#enter{position:absolute;left:calc(50% - var(--ball)/2);top:43%;--ball:clamp(22px,3vmin,38px);width:var(--ball);height:var(--ball);padding:0;background:#0b0b0b;border:0;border-radius:50%;animation:entrance-bounce 2.2s infinite;transform-origin:center bottom;will-change:transform;transition:none;z-index:1}
-#enter:hover{background:#202020}
-#enter::after{content:"";position:absolute;inset:-14px;border-radius:50%}
-#enter:focus-visible{outline:2px solid #555;outline-offset:12px}
-.gate-title{position:absolute;bottom:-.12em;left:50%;transform:translateX(-50%);white-space:nowrap;font:normal clamp(100px,21vw,380px)/.9 Arial,Helvetica,sans-serif;letter-spacing:-.075em;color:#0b0b0b;pointer-events:none}
-@keyframes entrance-bounce{
-  0%,100%{transform:translateY(0) scale(1.02,.98);animation-timing-function:cubic-bezier(.5,0,.85,.55)}
-  40%{transform:translateY(5.5vh) scale(.94,1.07);animation-timing-function:ease-out}
-  45%{transform:translateY(6vh) scale(1.14,.84);animation-timing-function:ease-out}
-  54%{transform:translateY(4vh) scale(.97,1.04);animation-timing-function:cubic-bezier(.15,.55,.4,1)}
-  100%{transform:translateY(0) scale(1.02,.98)}
-}
-@media(prefers-reduced-motion:reduce){#enter{animation:none;transform:none}}
-
 /* Quiet editorial details, with motion reserved for entry and interaction. */
 header nav button,footer nav button{position:relative}
 header nav button::after,footer nav button::after{content:"";position:absolute;left:0;right:0;bottom:2px;height:1px;background:currentColor;transform:scaleX(0);transform-origin:left;transition:transform .35s}
@@ -47,16 +31,115 @@ header nav button:hover::after,footer nav button:hover::after{transform:scaleX(1
 @media(max-width:700px){.rain-caption{top:20%;right:8%;max-width:185px}.rain-page h1{bottom:28%;font-size:120px}.rain-edge{bottom:24%}}
 @media(prefers-reduced-motion:reduce){.rain-caption,.rain-edge,.choice canvas,header nav button::after,footer nav button::after{transition:none;transform:none}.rain-caption{opacity:1}}
 </style>
-<link rel="stylesheet" href="design.css">
+<link rel="stylesheet" href="design.css?v=2">
 </head>
 <body class="waiting">
 <iframe id="glass-scene" src="studies/glass/index.html?embed=1" title="Glass water material" aria-hidden="true" tabindex="-1" hidden></iframe>
 <canvas id="water" aria-label="Interactive water canvas"></canvas>
-<div id="gate"><div class="gate-title" aria-hidden="true">WATER TRACES</div><button id="enter" aria-label="Enter Water Traces"></button></div>
-<header><nav aria-label="Main navigation"><button data-page="gallery">Collection</button><button data-page="about">About</button><button id="menu-open" aria-haspopup="dialog" aria-controls="menu" aria-expanded="false">Menu <span aria-hidden="true">☰</span></button></nav></header>
-<div id="menu" class="menu-overlay" role="dialog" aria-modal="true" aria-label="Explore Water Traces" hidden><div class="menu-top"><span>Explore the traces</span><button id="menu-close">Close ×</button></div><div class="menu-cards"><button class="menu-card rings" data-destination="home"><span class="menu-card-title">Home</span><span class="menu-art" aria-hidden="true"><i></i><i></i><i></i></span><span class="menu-card-copy">A place to begin</span><span class="menu-arrow" aria-hidden="true">↗</span></button><button class="menu-card ripples" data-destination="explore"><span class="menu-card-title">Explore</span><span class="menu-art" aria-hidden="true"><i></i><i></i><i></i></span><span class="menu-card-copy">Four forms of water</span><span class="menu-arrow" aria-hidden="true">↗</span></button><button class="menu-card stain" data-destination="stains"><span class="menu-card-title">Water stains</span><span class="menu-art" aria-hidden="true"><i></i><i></i><i></i></span><span class="menu-card-copy">A trace left behind</span><span class="menu-arrow" aria-hidden="true">↗</span></button><button class="menu-card foot" data-destination="footprints"><span class="menu-card-title">Footprints</span><span class="menu-art" aria-hidden="true"><i></i><i></i><i></i></span><span class="menu-card-copy">The shape of a passing</span><span class="menu-arrow" aria-hidden="true">↗</span></button><button class="menu-card tear" data-destination="tears"><span class="menu-card-title">Tears</span><span class="menu-art" aria-hidden="true"><i></i><i></i><i></i></span><span class="menu-card-copy">Held on glass</span><span class="menu-arrow" aria-hidden="true">↗</span></button><button class="menu-card rain" data-destination="rain"><span class="menu-card-title">Rain</span><span class="menu-art" aria-hidden="true"><i></i><i></i><i></i></span><span class="menu-card-copy">A thousand small arrivals</span><span class="menu-arrow" aria-hidden="true">↗</span></button><button class="menu-card rings" data-destination="create"><span class="menu-card-title">Leave a trace</span><span class="menu-art" aria-hidden="true"><i></i><i></i><i></i></span><span class="menu-card-copy">Make something of your own</span><span class="menu-arrow" aria-hidden="true">↗</span></button><button class="menu-card ripples" data-destination="gallery"><span class="menu-card-title">Collected traces</span><span class="menu-art" aria-hidden="true"><i></i><i></i><i></i></span><span class="menu-card-copy">A shared collection</span><span class="menu-arrow" aria-hidden="true">↗</span></button><button class="menu-card rings" data-destination="journal"><span class="menu-card-title">The book</span><span class="menu-art" aria-hidden="true"><i></i><i></i><i></i></span><span class="menu-card-copy">Read the project</span><span class="menu-arrow" aria-hidden="true">↗</span></button><button class="menu-card stain" data-destination="about"><span class="menu-card-title">About</span><span class="menu-art" aria-hidden="true"><i></i><i></i><i></i></span><span class="menu-card-copy">The story behind the work</span><span class="menu-arrow" aria-hidden="true">↗</span></button></div><div class="menu-bottom">A quiet study of water <span>Scroll to explore →</span></div></div>
+<div id="gate">
+  <div class="gate-center">
+    <button id="enter" type="button" aria-label="Enter Water Traces" disabled>
+      <span class="gate-ball" aria-hidden="true"></span>
+    </button>
+    <div class="gate-loading-line" aria-hidden="true"></div>
+  </div>
+  <div class="gate-caption">
+    <span id="gate-progress" role="progressbar" aria-label="Loading photographs" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">0</span>
+    <span class="gate-title" aria-hidden="true">Water Traces</span>
+  </div>
+</div>
+<header class="site-header">
+  <button class="project-name" type="button" data-page="home">Traces of Water<span>Binbing Yang</span></button>
+  <nav aria-label="Main navigation">
+    <button id="menu-open" type="button" aria-haspopup="dialog" aria-controls="menu" aria-expanded="false">Menu</button>
+    <button type="button" data-page="about">About</button>
+  </nav>
+  <div class="local-clock">
+    <span>Local time</span>
+    <time id="local-time">00:00</time>
+  </div>
+</header>
+<div id="menu" class="menu-overlay" role="dialog" aria-modal="true" aria-label="Explore Water Traces" hidden><div class="menu-top"><span>Explore the traces</span><button id="menu-close">Close ×</button></div><div class="menu-cards"><button class="menu-card rings" data-destination="home"><span class="menu-card-title">Photographs</span><span class="menu-art" aria-hidden="true"><i></i><i></i><i></i></span><span class="menu-card-copy">A place to begin</span><span class="menu-arrow" aria-hidden="true">↗</span></button><button class="menu-card ripples" data-destination="explore"><span class="menu-card-title">Explore</span><span class="menu-art" aria-hidden="true"><i></i><i></i><i></i></span><span class="menu-card-copy">Four forms of water</span><span class="menu-arrow" aria-hidden="true">↗</span></button><button class="menu-card stain" data-destination="stains"><span class="menu-card-title">Water stains</span><span class="menu-art" aria-hidden="true"><i></i><i></i><i></i></span><span class="menu-card-copy">A trace left behind</span><span class="menu-arrow" aria-hidden="true">↗</span></button><button class="menu-card foot" data-destination="footprints"><span class="menu-card-title">Footprints</span><span class="menu-art" aria-hidden="true"><i></i><i></i><i></i></span><span class="menu-card-copy">The shape of a passing</span><span class="menu-arrow" aria-hidden="true">↗</span></button><button class="menu-card tear" data-destination="tears"><span class="menu-card-title">Tears</span><span class="menu-art" aria-hidden="true"><i></i><i></i><i></i></span><span class="menu-card-copy">Held on glass</span><span class="menu-arrow" aria-hidden="true">↗</span></button><button class="menu-card rain" data-destination="rain"><span class="menu-card-title">Rain</span><span class="menu-art" aria-hidden="true"><i></i><i></i><i></i></span><span class="menu-card-copy">A thousand small arrivals</span><span class="menu-arrow" aria-hidden="true">↗</span></button><button class="menu-card rings" data-destination="create"><span class="menu-card-title">Leave a trace</span><span class="menu-art" aria-hidden="true"><i></i><i></i><i></i></span><span class="menu-card-copy">Make something of your own</span><span class="menu-arrow" aria-hidden="true">↗</span></button><button class="menu-card ripples" data-destination="gallery"><span class="menu-card-title">Collected traces</span><span class="menu-art" aria-hidden="true"><i></i><i></i><i></i></span><span class="menu-card-copy">A shared collection</span><span class="menu-arrow" aria-hidden="true">↗</span></button><button class="menu-card ripples" data-destination="draw"><span class="menu-card-title">Pixel drawing</span><span class="menu-art" aria-hidden="true"><i></i><i></i><i></i></span><span class="menu-arrow" aria-hidden="true">↗</span></button><button class="menu-card rings" data-destination="journal"><span class="menu-card-title">The book</span><span class="menu-art" aria-hidden="true"><i></i><i></i><i></i></span><span class="menu-card-copy">Read the project</span><span class="menu-arrow" aria-hidden="true">↗</span></button><button class="menu-card stain" data-destination="about"><span class="menu-card-title">About</span><span class="menu-art" aria-hidden="true"><i></i><i></i><i></i></span><span class="menu-card-copy">The story behind the work</span><span class="menu-arrow" aria-hidden="true">↗</span></button></div><div class="menu-bottom">A quiet study of water <span>Scroll to explore →</span></div></div>
 <main>
-<section class="page home" data-name="home"><div class="home-contour" aria-hidden="true"></div><h1>Water<br>Traces</h1><div class="intro"><p>Some things disappear.<br>Some things leave a trace.</p><button class="text-button" data-page="explore">Explore the water →</button></div></section>
+<section class="page home portfolio-page" data-name="home" aria-label="Traces of Water photographs">
+  <div class="portfolio-scroll" id="portfolio-scroll" tabindex="0" aria-label="Photograph index">
+    <div class="portfolio-track">
+      <div class="portfolio-stage">
+        <div class="portfolio-marquee">
+          <div class="marquee-window" id="portfolio-notice">
+            <div class="marquee-track">
+              <div class="marquee-copy">
+                <span>Notice.</span><span aria-hidden="true">Notice.</span><span aria-hidden="true">Notice.</span>
+              </div>
+              <div class="marquee-copy" aria-hidden="true">
+                <span>Notice.</span><span>Notice.</span><span>Notice.</span>
+              </div>
+            </div>
+          </div>
+          <button class="marquee-toggle" type="button" aria-label="Pause scrolling text" aria-controls="portfolio-notice"></button>
+        </div>
+        <div class="portfolio-gallery">
+          <ul class="portfolio-grid">
+            <li class="photo-slot">
+              <button class="photo-tile" type="button" data-work="stain">
+                <span class="photo-label"><span class="photo-title">Stain</span><span aria-hidden="true">↗</span></span>
+                <span class="photo-frame"><img src="assets/photos/stains.png" alt="Overlapping grey water rings on paper" fetchpriority="high"></span>
+              </button>
+            </li>
+            <li class="photo-slot">
+              <button class="photo-tile" type="button" data-work="footprint">
+                <span class="photo-label"><span class="photo-title">Footprint</span><span aria-hidden="true">↗</span></span>
+                <span class="photo-frame"><img src="assets/photos/footprints.jpg" alt="Wet bare footprints on concrete"></span>
+              </button>
+            </li>
+            <li class="photo-slot">
+              <button class="photo-tile" type="button" data-work="tears">
+                <span class="photo-label"><span class="photo-title">Tears</span><span aria-hidden="true">↗</span></span>
+                <span class="photo-frame"><img src="assets/photos/glass.jpg" alt="Condensation and water trails on glass"></span>
+              </button>
+            </li>
+            <li class="photo-slot">
+              <button class="photo-tile" type="button" data-work="rain">
+                <span class="photo-label"><span class="photo-title">Rain</span><span aria-hidden="true">↗</span></span>
+                <span class="photo-frame"><img src="assets/photos/drops.jpg" alt="Water beads reflecting light on brushed metal"></span>
+              </button>
+            </li>
+          </ul>
+        </div>
+        <button class="unfold-photos" type="button">Scroll to unfold <span aria-hidden="true">↓</span></button>
+      </div>
+    </div>
+    <nav class="portfolio-links" aria-label="More from Traces of Water">
+      <button type="button" data-page="explore">Explore <span aria-hidden="true">↗</span></button>
+      <button type="button" data-page="journal">The book <span aria-hidden="true">↗</span></button>
+      <button type="button" data-page="draw">Pixel drawing <span aria-hidden="true">↗</span></button>
+    </nav>
+  </div>
+</section>
+<section class="page work portfolio-page" data-name="work" aria-labelledby="work-title">
+  <div class="work-scroll" id="work-scroll" tabindex="0" aria-label="Photo study">
+    <div class="work-hero">
+      <button class="work-back" type="button"><span aria-hidden="true">←</span> Photographs</button>
+      <div class="work-copy">
+        <h1 id="work-title" tabindex="-1"></h1>
+        <p id="work-intro"></p>
+      </div>
+      <img class="work-cover" alt="">
+    </div>
+    <div class="work-media">
+      <div class="work-stills"></div>
+      <figure class="work-film">
+        <figcaption id="work-film-caption">Motion study</figcaption>
+        <video controls muted playsinline preload="none" aria-labelledby="work-film-caption"></video>
+      </figure>
+      <nav class="work-links" aria-label="Continue exploring">
+        <button class="work-interactive" type="button">Interactive scene <span aria-hidden="true">↗</span></button>
+        <button class="work-back" type="button">All photographs <span aria-hidden="true">↗</span></button>
+      </nav>
+    </div>
+  </div>
+</section>
+<section class="page scene" data-name="draw"><h1>Pixel drawing</h1></section>
 <section class="page explore" data-name="explore"><h1>Explore</h1><div class="choices"><button class="choice" data-page="stains"><canvas data-preview="stains"></canvas><span>Stains<i aria-hidden="true">↗</i></span></button><button class="choice" data-page="footprints"><canvas data-preview="footprints"></canvas><span>Footprints<i aria-hidden="true">↗</i></span></button><button class="choice" data-page="tears"><canvas data-preview="tears"></canvas><span>Tears<i aria-hidden="true">↗</i></span></button><button class="choice" data-page="rain"><canvas data-preview="rain"></canvas><span>Rain<i aria-hidden="true">↗</i></span></button></div></section>
 <section class="page scene" data-name="stains"><h1>Water<br>stains</h1></section>
 <section class="page scene" data-name="footprints"><h1>Footprints</h1></section>
@@ -77,21 +160,22 @@ header nav button:hover::after,footer nav button:hover::after{transform:scaleX(1
 <footer><nav aria-label="Page navigation"><button data-page="home">Home</button><button data-page="explore">Explore</button><button data-page="create">Leave a trace</button><button data-page="gallery">Collection</button></nav></footer>
 <script src="js/materials.js"></script>
 <script src="js/rain.js"></script>
+<script src="js/portfolio.js?v=2"></script>
 <script>
 'use strict';
 // Set this to the deployed backend URL. Do not put account secrets here.
 const API_URL = '';
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const cv=$('#water'),cx=cv.getContext('2d'),TAU=Math.PI*2;
-const order=['home','explore','stains','footprints','tears','rain','create','gallery','journal','about'];
+const order=['home','explore','stains','footprints','tears','rain','create','gallery','draw','journal','about'];
 const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const random=(a,b)=>a+Math.random()*(b-a);
 let W,H,page='home',entered=false,items=[],draft=[],ripples=[],particles=[],drops=[],previewArt=null;
 let frameTime=0,time=0,locked=0,lastWheel=0,wheelSum=0,pointer=null,lastStep=null,hold=null,step=0,colorCycle=0,busy=false;
 let galleryEpoch=0,cursor=null,loading=false;
-const homePixels=new Set();
-function drawHomePixel(x,y){const unit=18;const col=Math.floor(x/unit),row=Math.floor(y/unit);for(let i=0;i<5;i++){const dx=Math.round((Math.random()-.5)*5),dy=Math.round((Math.random()-.5)*5);if(Math.random()<.72)homePixels.add(`${col+dx},${row+dy}`)}if(homePixels.size>3500)homePixels.delete(homePixels.values().next().value)}
-function renderHomePixels(){cx.fillStyle="#8daaa4";for(const point of homePixels){const [x,y]=point.split(",").map(Number);cx.fillRect(x*18,y*18,16,16)}}
+const drawnPixels=new Set();
+function drawPixel(x,y){const unit=18;const col=Math.floor(x/unit),row=Math.floor(y/unit);for(let i=0;i<5;i++){const dx=Math.round((Math.random()-.5)*5),dy=Math.round((Math.random()-.5)*5);if(Math.random()<.72)drawnPixels.add(`${col+dx},${row+dy}`)}if(drawnPixels.size>3500)drawnPixels.delete(drawnPixels.values().next().value)}
+function renderPixels(){cx.fillStyle="#8daaa4";for(const point of drawnPixels){const [x,y]=point.split(",").map(Number);cx.fillRect(x*18,y*18,16,16)}}
 const glassFrame=$('#glass-scene');
 let glassReady=false;
 function glassMessage(action,extra={}){glassFrame.contentWindow.postMessage({type:'water-glass',action,...extra},'*')}
@@ -108,34 +192,145 @@ function saveDraft(){try{localStorage.setItem('water-traces-draft-v1',JSON.strin
 function validMark(m){return m&&['stains','footprints','tears','rain'].includes(m.type)&&/^#[\da-f]{6}$/i.test(m.color)&&['x','y','size','seed','angle'].every(k=>Number.isFinite(m[k]))&&m.x>=0&&m.x<=1&&m.y>=0&&m.y<=1&&m.size>=.005&&m.size<=.15&&m.seed>=0&&m.seed<=100&&Math.abs(m.angle)<=4}
 try{const stored=JSON.parse(localStorage.getItem('water-traces-draft-v1')||'[]');if(Array.isArray(stored))draft=stored.filter(validMark).slice(0,180)}catch{}
 function stopHold(){clearInterval(hold);hold=null;if(glassReady)glassMessage('up')}
-function go(name){if(!order.includes(name)&&name!=='art')return;stopHold();pointer=null;lastStep=null;items=[];drops=[];ripples=[];page=name;rainScene.reset();document.body.dataset.page=name;syncGlass();locked=performance.now()+850;$$('.page').forEach(p=>{const active=p.dataset.name===name;p.classList.toggle('active',active);p.inert=!active;p.setAttribute('aria-hidden',String(!active))});$$('[data-page]').forEach(b=>{const active=b.dataset.page===name;b.classList.toggle('current',active);active?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current')});document.body.style.color=name==='rain'?'#eff5f5':'#202020';if(name==='gallery')loadGallery(true);if(name==='stains'||name==='home'){add('stains',W*.68,H*.4,ink[0]);add('stains',W*.75,H*.5,ink[1])}}
-$$('.page h1').forEach(h=>{const nodes=[...h.childNodes];h.replaceChildren();for(const node of nodes){if(node.nodeName==='BR'){h.append(document.createElement('br'));continue}for(const word of node.textContent.split(/(\s+)/)){if(!word.trim()){h.append(document.createTextNode(word));continue}const group=document.createElement('span');group.className='word';for(const char of word){const span=document.createElement('span');span.className='char';span.textContent=char;span.style.transitionDelay=reduced?'0s':`${Math.random()*.45}s`;group.append(span)}h.append(group)}}});
+function go(name) {
+  if (!order.includes(name) && name !== 'art' && name !== 'work') return;
+  stopHold();
+  pointer = null;
+  lastStep = null;
+  items = [];
+  drops = [];
+  ripples = [];
+  page = name;
+  rainScene.reset();
+  document.body.dataset.page = name;
+  syncGlass();
+  locked = performance.now() + 850;
+
+  for (const panel of $$('.page')) {
+    const active = panel.dataset.name === name;
+    panel.classList.toggle('active', active);
+    panel.inert = !active;
+    panel.setAttribute('aria-hidden', String(!active));
+  }
+  for (const button of $$('[data-page]')) {
+    const active = button.dataset.page === name;
+    button.classList.toggle('current', active);
+    if (active) button.setAttribute('aria-current', 'page');
+    else button.removeAttribute('aria-current');
+  }
+
+  document.body.style.color = name === 'rain' ? '#eff5f5' : '#202020';
+  portfolio.pageChanged(name);
+  if (name === 'gallery') loadGallery(true);
+  if (name === 'stains') {
+    add('stains', W * .68, H * .4, ink[0]);
+    add('stains', W * .75, H * .5, ink[1]);
+  }
+}
+
+$$('.page:not(.portfolio-page) h1').forEach(h=>{const nodes=[...h.childNodes];h.replaceChildren();for(const node of nodes){if(node.nodeName==='BR'){h.append(document.createElement('br'));continue}for(const word of node.textContent.split(/(\s+)/)){if(!word.trim()){h.append(document.createTextNode(word));continue}const group=document.createElement('span');group.className='word';for(const char of word){const span=document.createElement('span');span.className='char';span.textContent=char;span.style.transitionDelay=reduced?'0s':`${Math.random()*.45}s`;group.append(span)}h.append(group)}}});
 $$('[data-page]').forEach(b=>b.onclick=()=>go(b.dataset.page));
-function enter(){if(entered)return;entered=true;document.body.classList.remove('waiting');$('#gate').classList.add('closed');$('#gate').inert=true;go(page);$('footer [data-page="home"]').focus()}
-let opening=false;
-$('#enter').onclick=()=>{
-  if(opening||entered)return;opening=true;
-  const ball=$('#enter');
-  if(reduced||!ball.animate){enter();return;}
-  const rect=ball.getBoundingClientRect();
-  ball.style.animation='none';ball.style.left=rect.left+'px';ball.style.top=rect.top+'px';ball.style.width=rect.width+'px';ball.style.height=rect.height+'px';ball.style.transformOrigin='center';
-  const scale=Math.hypot(innerWidth,innerHeight)*2/Math.min(rect.width,rect.height);
-  const transition=ball.animate([{transform:'scale(1)'},{transform:`scale(${scale})`}],{duration:600,easing:'cubic-bezier(.65,0,.25,1)',fill:'forwards'});
-  transition.onfinish=enter;
-};
+function enter() {
+  if (entered) return;
+  entered = true;
+  document.body.classList.remove('waiting');
+  $('#gate').classList.add('closed');
+  $('#gate').inert = true;
+  go(page);
+  if (page !== 'home') $('footer [data-page="home"]').focus();
+}
+function prepareEntrance() {
+  const gate = $('#gate');
+  const button = $('#enter');
+  const counter = $('#gate-progress');
+  const photos = $$('.portfolio-grid img');
+  const started = performance.now();
+  const minimum = reduced ? 0 : 520;
+  const deadline = 3500;
+  let completed = 0;
+
+  function finishPhoto() {
+    completed += 1;
+  }
+
+  for (const photo of photos) {
+    if (photo.decode) {
+      photo.decode().then(finishPhoto, finishPhoto);
+    } else if (photo.complete) {
+      finishPhoto();
+    } else {
+      photo.addEventListener('load', finishPhoto, {once: true});
+      photo.addEventListener('error', finishPhoto, {once: true});
+    }
+  }
+
+  function update(now) {
+    if (entered) return;
+    const elapsed = now - started;
+    const loaded = photos.length ? 100 * completed / photos.length : 100;
+    const reveal = minimum ? Math.min(100, 100 * elapsed / minimum) : 100;
+    const progress = String(Math.floor(Math.min(loaded, reveal)));
+    if (counter.textContent !== progress) {
+      counter.textContent = progress;
+      counter.setAttribute('aria-valuenow', progress);
+    }
+
+    if (elapsed >= minimum && (completed === photos.length || elapsed >= deadline)) {
+      gate.classList.add('ready');
+      counter.setAttribute('aria-hidden', 'true');
+      button.disabled = false;
+      return;
+    }
+    requestAnimationFrame(update);
+  }
+
+  button.addEventListener('click', enter);
+  requestAnimationFrame(update);
+}
+
 const menu=$('#menu'),menuOpen=$('#menu-open'),menuClose=$('#menu-close');
 function closeMenu(){menu.hidden=true;menuOpen.setAttribute('aria-expanded','false');menuOpen.focus()}
 menuOpen.addEventListener('click',()=>{stopHold();menu.hidden=false;menuOpen.setAttribute('aria-expanded','true');menuClose.focus()});
 menuClose.addEventListener('click',closeMenu);
 menu.querySelectorAll('[data-destination]').forEach(card=>card.addEventListener('click',()=>{closeMenu();go(card.dataset.destination)}));
 menu.addEventListener('keydown',e=>{if(e.key==='Escape'){e.preventDefault();closeMenu()}else if(e.key==='Tab'){const controls=[menuClose,...menu.querySelectorAll('.menu-card')];const index=controls.indexOf(document.activeElement);if(e.shiftKey&&index===0){e.preventDefault();controls.at(-1).focus()}else if(!e.shiftKey&&index===controls.length-1){e.preventDefault();controls[0].focus()}}});
+const portfolio = setupPortfolio(go);
 function change(direction){const i=order.indexOf(page);if(i>=0)go(order[Math.max(0,Math.min(order.length-1,i+direction))])}
-addEventListener('wheel',e=>{if(!document.querySelector('#menu').hidden)return;if(!entered||e.target.closest('input,select,.gallery-list,.about-copy,.art-layout,.journal-scroll'))return;e.preventDefault();const now=performance.now(),gap=now-lastWheel;lastWheel=now;if(now<locked){wheelSum=0;return}if(gap>180)wheelSum=0;const dy=e.deltaY*(e.deltaMode===1?16:e.deltaMode===2?H:1);if(Math.sign(dy)!==Math.sign(wheelSum))wheelSum=0;wheelSum+=dy;if(Math.abs(wheelSum)>70){change(Math.sign(wheelSum));wheelSum=0}},{passive:false});
-addEventListener('keydown',e=>{if(!document.querySelector('#menu').hidden)return;if(!entered||e.target.closest('input,select,button,a'))return;if(['ArrowDown','PageDown','ArrowUp','PageUp'].includes(e.key)){e.preventDefault();change(['ArrowDown','PageDown'].includes(e.key)?1:-1)}});
-function interact(x,y){if(!entered)return;if(page==='home'){drawHomePixel(x,y);return}if(page==='create'){add($('#mark-type').value,x,y,$('#color').value,true);return}if(['stains','footprints'].includes(page)){add(page,x,y,ink[page==='stains'?colorCycle++%ink.length:0]);return}if(page==='tears'&&!glassReady){drops.push({x:x/W,y:y/H,v:random(8,18),tear:true});if(drops.length>90)drops.shift()}if(page==='rain')rainScene.hit(x,y,1.5)}
+function usesNativeScroll() {
+  return page === 'home' || page === 'work';
+}
+
+addEventListener('wheel', event => {
+  if (!menu.hidden || !entered || usesNativeScroll()) return;
+  if (event.target.closest('input,select,.gallery-list,.about-copy,.art-layout,.journal-scroll')) return;
+  event.preventDefault();
+  const now = performance.now();
+  const gap = now - lastWheel;
+  lastWheel = now;
+  if (now < locked || gap > 180) wheelSum = 0;
+  if (now < locked) return;
+  const dy = event.deltaY * (event.deltaMode === 1 ? 16 : event.deltaMode === 2 ? H : 1);
+  if (Math.sign(dy) !== Math.sign(wheelSum)) wheelSum = 0;
+  wheelSum += dy;
+  if (Math.abs(wheelSum) > 70) {
+    change(Math.sign(wheelSum));
+    wheelSum = 0;
+  }
+}, {passive: false});
+
+addEventListener('keydown', event => {
+  if (!menu.hidden || !entered || usesNativeScroll()) return;
+  if (event.target.closest('input,select,button,a')) return;
+  if (['ArrowDown', 'PageDown', 'ArrowUp', 'PageUp'].includes(event.key)) {
+    event.preventDefault();
+    change(['ArrowDown', 'PageDown'].includes(event.key) ? 1 : -1);
+  }
+});
+
+function interact(x,y){if(!entered)return;if(page==='draw'){drawPixel(x,y);return}if(page==='create'){add($('#mark-type').value,x,y,$('#color').value,true);return}if(['stains','footprints'].includes(page)){add(page,x,y,ink[page==='stains'?colorCycle++%ink.length:0]);return}if(page==='tears'&&!glassReady){drops.push({x:x/W,y:y/H,v:random(8,18),tear:true});if(drops.length>90)drops.shift()}if(page==='rain')rainScene.hit(x,y,1.5)}
 cv.addEventListener('pointerdown',e=>{if(!entered||performance.now()<locked)return;stopHold();cv.setPointerCapture(e.pointerId);pointer={id:e.pointerId,x:e.clientX,y:e.clientY,startX:e.clientX,startY:e.clientY,touch:e.pointerType==='touch'};lastStep={x:e.clientX,y:e.clientY};interact(e.clientX,e.clientY);if(page==='tears'&&glassReady)glassMessage('down',{x:e.clientX/W,y:e.clientY/H});if(page==='tears'&&!glassReady)hold=setInterval(()=>{if(pointer)interact(pointer.x,pointer.y)},400)});
-cv.addEventListener('pointermove',e=>{if(pointer&&page==='tears'&&glassReady)glassMessage('move',{x:e.clientX/W,y:e.clientY/H});if(pointer){pointer.x=e.clientX;pointer.y=e.clientY;if(pointer.touch&&Math.abs(pointer.y-pointer.startY)>30)stopHold()}if(performance.now()<locked)return;if(page==='home'&&pointer){drawHomePixel(e.clientX,e.clientY);return}if(page!=='footprints'&&!(page==='create'&&pointer))return;if(!lastStep){lastStep={x:e.clientX,y:e.clientY};return}if(Math.hypot(e.clientX-lastStep.x,e.clientY-lastStep.y)>45){interact(e.clientX,e.clientY);lastStep={x:e.clientX,y:e.clientY}}});
-cv.addEventListener('pointerup',e=>{if(pointer&&pointer.touch&&page!=='create'){const dx=e.clientX-pointer.startX,dy=e.clientY-pointer.startY;if(Math.abs(dy)>90&&Math.abs(dy)>Math.abs(dx)*1.3)change(dy<0?1:-1)}stopHold();pointer=null});
+cv.addEventListener('pointermove',e=>{if(pointer&&page==='tears'&&glassReady)glassMessage('move',{x:e.clientX/W,y:e.clientY/H});if(pointer){pointer.x=e.clientX;pointer.y=e.clientY;if(pointer.touch&&Math.abs(pointer.y-pointer.startY)>30)stopHold()}if(performance.now()<locked)return;if(page==='draw'&&pointer){drawPixel(e.clientX,e.clientY);return}if(page!=='footprints'&&!(page==='create'&&pointer))return;if(!lastStep){lastStep={x:e.clientX,y:e.clientY};return}if(Math.hypot(e.clientX-lastStep.x,e.clientY-lastStep.y)>45){interact(e.clientX,e.clientY);lastStep={x:e.clientX,y:e.clientY}}});
+cv.addEventListener('pointerup',e=>{if(pointer&&pointer.touch&&page!=='create'&&page!=='draw'){const dx=e.clientX-pointer.startX,dy=e.clientY-pointer.startY;if(Math.abs(dy)>90&&Math.abs(dy)>Math.abs(dx)*1.3)change(dy<0?1:-1)}stopHold();pointer=null});
 function cancel(){stopHold();pointer=null}cv.addEventListener('pointercancel',cancel);cv.addEventListener('lostpointercapture',cancel);addEventListener('blur',cancel);
 function message(el,text){el.textContent=text}
 async function api(path,options={}){if(!API_URL)throw Error('The public collection is not connected yet. Your draft is still saved on this device.');const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),15000);try{const r=await fetch(API_URL.replace(/\/$/,'')+path,{...options,signal:controller.signal});const data=await r.json();if(!r.ok)throw Error(data.error||'The request could not be completed.');return data}finally{clearTimeout(timer)}}
@@ -159,11 +354,13 @@ function drawSurface(){
     cx.strokeStyle=`rgba(156,190,193,${.012+(i%4)*.004})`;cx.stroke();
   }
 }
-function draw(t){const dt=Math.min((t-frameTime)/1000||.016,.04);frameTime=t;time+=dt;if(page==='rain'){rainScene.draw(cx,W,H,dt,time,reduced);requestAnimationFrame(draw);return}cx.fillStyle=page==='rain'?'#10191d':page==='tears'?'#f2f5f7':'#f8f7f2';cx.fillRect(0,0,W,H);if(page==='home')renderHomePixels();if(page==='create'){for(const m of draft)shape(cx,m,W,H)}else for(const m of items){m.age+=dt;shape(cx,m,W,H,Math.min(1,m.age*2)*Math.min(1,(35-m.age)/8),m.age)}items=items.filter(m=>m.age<35);
+function draw(t){const dt=Math.min((t-frameTime)/1000||.016,.04);frameTime=t;time+=dt;if(usesNativeScroll()){requestAnimationFrame(draw);return}if(page==='rain'){rainScene.draw(cx,W,H,dt,time,reduced);requestAnimationFrame(draw);return}cx.fillStyle=page==='rain'?'#10191d':page==='tears'?'#f2f5f7':'#f8f7f2';cx.fillRect(0,0,W,H);if(page==='draw')renderPixels();if(page==='create'){for(const m of draft)shape(cx,m,W,H)}else for(const m of items){m.age+=dt;shape(cx,m,W,H,Math.min(1,m.age*2)*Math.min(1,(35-m.age)/8),m.age)}items=items.filter(m=>m.age<35);
 for(const r of ripples){r.t+=dt;WaterMaterial.ring(cx,r.x*W,r.y*H,8+(reduced?18:r.t*36),page==='rain'?.24:.55,Math.pow(Math.max(0,1-r.t/3),2),page==='rain')}ripples=ripples.filter(r=>r.t<3);
 if(page==='rain')drawSurface();if(page==='rain'&&!reduced&&Math.random()<dt*55)drops.push({x:Math.random(),y:-.08,v:random(280,620),target:random(.5,1),length:random(12,25),tear:false});for(const d of drops){d.y+=d.v*dt/H;if(d.tear){d.v+=dt*22;cx.save();cx.lineWidth=3;cx.strokeStyle='rgba(120,148,158,.045)';cx.beginPath();cx.moveTo(d.x*W,Math.max(0,d.y*H-100));cx.lineTo(d.x*W,d.y*H);cx.stroke();cx.restore();shape(cx,{type:'tears',x:d.x,y:d.y,size:.012,angle:0,seed:1,color:ink[0]},W,H);if(d.y>.8){add('stains',d.x*W,H*.8,ink[0]);d.dead=true}}else{cx.strokeStyle='#bdd6df';cx.globalAlpha=.12;cx.lineWidth=.6;cx.beginPath();cx.moveTo(d.x*W,d.y*H);cx.lineTo(d.x*W-1,d.y*H+d.length);cx.stroke();cx.globalAlpha=1;if(d.y>=d.target){ripples.push({x:d.x,y:d.target,t:0,color:'#bdd6df'});d.dead=true}}}drops=drops.filter(d=>!d.dead).slice(-120);requestAnimationFrame(draw)}
 for(const c of $$('[data-preview]')){c.width=400;c.height=300;const type=c.dataset.preview;for(let i=0;i<5;i++)shape(c.getContext('2d'),makeMark(type,.35+i*.085,.35+Math.sin(i)*.15,ink[i%ink.length]),400,300)}
-$$('.page').forEach(p=>{p.inert=true;p.setAttribute('aria-hidden','true')});requestAnimationFrame(draw);if(location.hash.startsWith('#trace='))openLinked();
+$$('.page').forEach(p=>{p.inert=true;p.setAttribute('aria-hidden','true')});requestAnimationFrame(draw);
+prepareEntrance();
+if(location.hash.startsWith('#trace='))openLinked();
 </script>
 </body>
 </html>
